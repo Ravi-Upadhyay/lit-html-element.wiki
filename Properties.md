@@ -1,4 +1,4 @@
-## Working with properties
+## Working with Properties
 
 ### Index
 
